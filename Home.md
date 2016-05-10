@@ -1,6 +1,6 @@
-### On implementation details
+### On the authors' implementation details
 
-I heard form Dr. Mnih, the first author of the paper, that:
+I received a confirmation by e-mail from Dr. Mnih:
 - On optimization
  - They use the exact RMSprop represented by the equations (8) and (9)
  - The RMSprop parameters they used are: eta=7e-4, epsilon=0.1, alpha=0.99
